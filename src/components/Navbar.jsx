@@ -2,6 +2,7 @@ import React, { useEffect ,useState  } from "react";
 import {assets} from '../assets/assets'
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useClerk, useUser ,UserButton} from "@clerk/clerk-react";
+import About from "../pages/About";
 
 const BookIcon = () => {
     return (
@@ -31,7 +32,7 @@ const Navbar = () => {
         { name: 'Home', path: '/' },
         { name: 'Hotels', path: '/rooms' },
         { name: 'Experince', path: '/' },
-        { name: 'About', path: '/' },
+        { name: 'About', path: '/About' },
     ];
 
     const ref = React.useRef(null)
