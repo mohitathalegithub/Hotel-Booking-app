@@ -4,6 +4,7 @@ import FeaturedDestination from '../components/FeaturedDestination'
 import Exclusiveoffers from '../components/Exclusiveoffers'
 import Testimonials from '../components/Testimonials'
 import NewsLetter from '../components/NewsLetter'
+import About from './About'
 
 const Home = () => {
   return (
@@ -13,6 +14,7 @@ const Home = () => {
        <Exclusiveoffers/>
        <Testimonials/>
        <NewsLetter/>
+       <About/>
        
       
       
